@@ -16,21 +16,21 @@
 in
   stdenv.mkDerivation (finalAttrs: {
     pname = "deepseek-harness";
-    version = "0.2.2-rc.3";
+    version = "0.2.3-alpha.3";
 
     # Upstream publishes no git tags; pin the master commit this version was read from.
     src = fetchFromGitHub {
       owner = "deepseek-ai";
       repo = "deepseek-harness";
-      rev = "39163dd30f703a79079e2d2446545cff3c453738";
-      hash = "sha256-7ssa8MVojSf0J24vQI9tWXTL6ZOBVjDOrPdbzZl5ImA=";
+      rev = "841f76d3c51966375ebed9b25512ebce4ac02079";
+      hash = "sha256-WNu1bNrifAeabphYwpQvRVq6VTvhKTXB86RzCY0DtTI=";
     };
 
     pnpmDeps = fetchPnpmDeps {
       inherit (finalAttrs) pname version src;
       inherit pnpm;
       fetcherVersion = 4;
-      hash = "sha256-72J0OffgUUTdFB6OPwy1VuD581lp/NroTGOZROn7kDg=";
+      hash = "sha256-ne/5DpoTpFy1sAogR9L2oNPx9kyAOv33DoRuO9i7PAA=";
     };
 
     nativeBuildInputs = [

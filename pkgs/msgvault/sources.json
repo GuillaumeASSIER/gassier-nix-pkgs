@@ -1,21 +1,21 @@
 {
-  "version": "0.23.0",
+  "version": "0.26.0",
   "platforms": {
     "x86_64-linux": {
-      "asset": "msgvault_0.23.0_linux_amd64.tar.gz",
-      "hash": "sha256-43IeS9qQoz7tOP7AObI3bnJxIbzMvaqbRuYuiz0yMO8="
+      "asset": "msgvault_0.26.0_linux_amd64.tar.gz",
+      "hash": "sha256-ENeswlRBPLgsLFAHnDe+xelpvYCOyHv3o8+3D8y1pME="
     },
     "aarch64-linux": {
-      "asset": "msgvault_0.23.0_linux_arm64.tar.gz",
-      "hash": "sha256-CSDAd2wPJcjG1KBiK7tdBmC7Ib4lsbIboSbWIai+VAI="
+      "asset": "msgvault_0.26.0_linux_arm64.tar.gz",
+      "hash": "sha256-aK3SQNmDEyFCeE3BzZ5wXNptYHzf2bvaDW9L6PMU9i8="
     },
     "x86_64-darwin": {
-      "asset": "msgvault_0.23.0_darwin_amd64.tar.gz",
-      "hash": "sha256-VHj9R3K3GfVhLQbkBpUEbe+Hut1GqEGLkX93BOYyjKY="
+      "asset": "msgvault_0.26.0_darwin_amd64.tar.gz",
+      "hash": "sha256-lQlgUFIpOIzOKUh9NqBQPWPaUqhBPDH2OzIzMz+GaAM="
     },
     "aarch64-darwin": {
-      "asset": "msgvault_0.23.0_darwin_arm64.tar.gz",
-      "hash": "sha256-VY4QGqW9KzC3LQDCPJCkiPoL1237kI+qB3LtmT8eHbc="
+      "asset": "msgvault_0.26.0_darwin_arm64.tar.gz",
+      "hash": "sha256-UltranIrUydMyM3Mvw5lg20mld5Q1+ekwJ/JF2kKxOk="
     }
   }
 }

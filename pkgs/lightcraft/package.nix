@@ -26,8 +26,8 @@
   autoAddDriverRunpath,
   craft-fonts,
 }: let
-  # Version matches the upstream [workspace.package] version at this tag (v0.21.1).
-  version = "0.21.1";
+  # Version matches the upstream [workspace.package] version at this tag (v0.22.0).
+  version = "0.22.0";
 
   isLinux = stdenv.hostPlatform.isLinux;
 
@@ -60,7 +60,7 @@ in
       owner = "storytold";
       repo = "lightcraft";
       rev = "v${version}";
-      hash = "sha256-2iqJCmah1bEVCxQ1VeiPWuhuHcR6U6gj6BYYUu4EcsY=";
+      hash = "sha256-EKbSyyRlafkuAh2SUV91ig26sazj9ymUM5huyELT45c=";
     };
 
     # Sync the build-time lock with the vendoring lock above: drop the
@@ -81,22 +81,25 @@ in
     cargoLock = {
       lockFile = patchedLock;
       outputHashes = {
-        "craft-crw-0.1.0" = "sha256-Z6JTbIROXDFkdmdPmuLlo15uy7ZjxGX+EemLoz2G4gk=";
-        "craft-tiff-0.1.0" = "sha256-5NqPcwqAM9U+wd4kRFJxqcdP1jADW16a5vPtXey2C0A=";
-        "craft-ui-0.1.0" = "sha256-BRkWxb796qLWtF1U1EqCZFa8h1YCuoAZcXrVWMN8MEY=";
-        "craft-update-0.1.0" = "sha256-BD+uNOEutI9lGz1sWcdOBC4+VgT/7HlwpWGY73ZiGxs=";
+        "craft-crw-0.1.0" = "sha256-jkqN5HaVDDIzzG6vkZSkjHWpCDWwTlWCgf/YsMqE5xY=";
+        "craft-tiff-0.1.0" = "sha256-jkqN5HaVDDIzzG6vkZSkjHWpCDWwTlWCgf/YsMqE5xY=";
+        "craft-ui-0.1.0" = "sha256-jkqN5HaVDDIzzG6vkZSkjHWpCDWwTlWCgf/YsMqE5xY=";
+        "craft-update-0.1.0" = "sha256-jkqN5HaVDDIzzG6vkZSkjHWpCDWwTlWCgf/YsMqE5xY=";
         "ecolor-0.37.0" = "sha256-xzgBk6K1X/MZ8WUlIdy+r/0cf1FDkhJJuwQHZX+WY9U=";
         "winit-0.30.13" = "sha256-+67bk7cqhM5VHqROL3PeghmhKJvlPIxhU73ay45vaxw=";
       };
     };
 
-    # Both binaries, as the upstream .deb/.rpm install them.
+    # Both binaries, as the upstream .deb/.rpm install them, with the HEIF
+    # support upstream's release packaging enables (packaging/linux/package.sh).
     cargoBuildFlags = [
       "--locked"
       "-p"
       "lightcraft"
       "-p"
       "lightcraft-cli"
+      "--features"
+      "lightcraft/heif,lightcraft-cli/heif"
     ];
 
     # Upstream `cargo xtask ci` runs `cargo test --workspace`; sandbox-incompatible tests

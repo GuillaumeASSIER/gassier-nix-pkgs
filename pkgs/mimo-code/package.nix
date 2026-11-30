@@ -15,7 +15,7 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "mimo-code";
-  version = "0.1.17";
+  version = "0.1.18";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -24,7 +24,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     owner = "XiaomiMiMo";
     repo = "MiMo-Code";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-+PZ1pzYinkpHJ70eQKsS+frgCqaXKKcdfFqwxHskAL0=";
+    hash = "sha256-zJY9VUuoTAAySPeRYhas28QQnq/TbzS4DPttiXHwcXo=";
   };
 
   node_modules = stdenvNoCC.mkDerivation {
@@ -83,7 +83,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
     dontFixup = true;
 
-    outputHash = "sha256-rL3SEyw0rYRSeWTRKntS/M9bC6SwcM5l+Ig5xYqsYPM=";
+    outputHash = "sha256-uN2K08yT2qqs6kEhW62t60PwMTFDA5TRDqKGZ9m5Lc4=";
     outputHashAlgo = "sha256";
     outputHashMode = "recursive";
   };

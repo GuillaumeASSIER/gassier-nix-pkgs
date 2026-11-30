@@ -9,7 +9,7 @@
 }:
 buildNpmPackage (finalAttrs: {
   pname = "torlink";
-  version = "1.11.0";
+  version = "1.11.1";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -18,11 +18,11 @@ buildNpmPackage (finalAttrs: {
     owner = "baairon";
     repo = "torlink";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-FGKq2/ZsZpFiov9P47d0JR0BvNt9sxQyZloRfTIhWWE=";
+    hash = "sha256-bSdjiVpZJSVIicz4CT7a4mNj4xR42J8mfwXAd/9+zAA=";
   };
 
   nodejs = nodejs_22;
-  npmDepsHash = "sha256-hvcEWJeVPvKk0EPJrqaHoP3ZXbjWuip1G5ZZCPwNOAs=";
+  npmDepsHash = "sha256-UpvVXnMeeYTKzg1GHdN1TLnd9SS5CMEtVmpDAKSkMvk=";
 
   # ignore-scripts for ip-set broken preinstall
   npmFlags = ["--ignore-scripts"];

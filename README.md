@@ -8,18 +8,21 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | --- | --- | --- |
 | godap | 2.12.2 | [Macmod/godap](https://github.com/Macmod/godap) |
 | gitea-cli | 1.2.0 | [gitea/cli](https://gitea.com/gitea/cli) |
-| mimo-code | 0.1.17 | [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) |
+| mimo-code | 0.1.18 | [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) |
 | murmure | 2.0.3 | [Kieierra/murmure](https://github.com/Kieirra/murmure) |
-| torlink | 1.11.0 | [baairon/torlink](https://github.com/baairon/torlink) |
-| ollama | 0.40.16 | [ollama/ollama](https://github.com/ollama/ollama) |
+| torlink | 1.11.1 | [baairon/torlink](https://github.com/baairon/torlink) |
+| ollama | 0.40.19 | [ollama/ollama](https://github.com/ollama/ollama) |
 | stoat-desktop | 1.5.4 | [stoatchat/for-desktop](https://github.com/stoatchat/for-desktop) |
-| deepseek-harness | 0.2.2-rc.3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
+| deepseek-harness | 0.2.3-alpha.3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 | mtplvcap | 1.6.2 | [puhitaku/mtplvcap](https://github.com/puhitaku/mtplvcap) |
 | higgsfield | 1.2.3 | [higgsfield-ai/cli](https://github.com/higgsfield-ai/cli) |
-| msgvault | 0.23.0 | [kenn-io/msgvault](https://github.com/kenn-io/msgvault) |
-| lightcraft | 0.21.1 | [storytold/lightcraft](https://github.com/storytold/lightcraft) |
+| msgvault | 0.26.0 | [kenn-io/msgvault](https://github.com/kenn-io/msgvault) |
+| lightcraft | 0.22.0 | [storytold/lightcraft](https://github.com/storytold/lightcraft) |
 | photocraft | 0.23.1 | [storytold/photocraft](https://github.com/storytold/photocraft) |
-| filmcraft | 0.20.1 | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
+| filmcraft | 0.21.0 | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
+| pdfcraft | 0.22.0 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
+| mailcraft | 0.43.0 | [ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft) |
+| solidcraft | 0.51.2 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
 
 ## Installation and Usage
 

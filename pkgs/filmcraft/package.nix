@@ -27,8 +27,8 @@
   autoAddDriverRunpath,
   craft-fonts,
 }: let
-  # Version matches the upstream [workspace.package] version at this tag (v0.20.1).
-  version = "0.20.1";
+  # Version matches the upstream [workspace.package] version at this tag (v0.21.0).
+  version = "0.21.0";
 
   isLinux = stdenv.hostPlatform.isLinux;
 
@@ -61,7 +61,7 @@ in
       owner = "storytold";
       repo = "filmcraft";
       rev = "v${version}";
-      hash = "sha256-efnUlfnS56t760z0hwQHGUtp4x7zzKnW6BJkyWwa1RQ=";
+      hash = "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=";
     };
 
     # Sync the build-time lock with the vendoring lock above: drop the
@@ -82,19 +82,26 @@ in
     cargoLock = {
       lockFile = patchedLock;
       outputHashes = {
-        "craft-audio-0.1.0" = "sha256-DaZ2+q+VFG7N2HSDG37u0fudblG8gnIBFFvVZFObBJY=";
-        "craft-web-api-0.1.0" = "sha256-HB6oIO8qOj1t36/9yuXNssdHMMiVeJdidnm/uSFaFps=";
-        "ecolor-0.37.0" = "sha256-xzgBk6K1X/MZ8WUlIdy+r/0cf1FDkhJJuwQHZX+WY9U=";
+        "craft-audio-0.1.0" = "sha256-APB2lrPHUyFadeadsJyQb3ketiqlYKRnvvxcYV84+mY=";
+        "craft-web-api-0.1.0" = "sha256-APB2lrPHUyFadeadsJyQb3ketiqlYKRnvvxcYV84+mY=";
+        "craft-fcproj-format-0.1.0" = "sha256-MiF6t6hG4kzRzkdGcrqbQ+4RRuQ32RZyNkEHr7hoLo8=";
+        "vectorcraft-geom-0.18.0" = "sha256-bX2yTI2K4Xk4YNoNcS2WxyjJyp09iVtEJlqV37fVytM=";
+        "ecolor-0.37.0" = "sha256-0DbH55281NsLhu23fqLyFwWnRQZjv5/Rg7IOelza+7M=";
         "winit-0.30.13" = "sha256-+67bk7cqhM5VHqROL3PeghmhKJvlPIxhU73ay45vaxw=";
       };
     };
 
+    # Both binaries, as the upstream .deb/.rpm install them, with the neural
+    # text-to-speech voices upstream's release packaging enables
+    # (packaging/linux/package.sh; the models download on first use at runtime).
     cargoBuildFlags = [
       "--locked"
       "-p"
       "filmcraft"
       "-p"
       "filmcraft-cli"
+      "--features"
+      "filmcraft/neural-voices"
     ];
 
     # Upstream `cargo xtask ci` runs `cargo test --workspace`; sandbox-incompatible
