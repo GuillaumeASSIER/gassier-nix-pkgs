@@ -38,7 +38,6 @@
       murmure = pkgs.callPackage ./pkgs/murmure {};
       ollama = pkgs.callPackage ./pkgs/ollama {};
       stoat-desktop = pkgs.callPackage ./pkgs/stoat-desktop {};
-      deepseek-harness = pkgs.callPackage ./pkgs/deepseek-harness {};
       mtplvcap = pkgs.callPackage ./pkgs/mtplvcap {};
       higgsfield = pkgs.callPackage ./pkgs/higgsfield {};
       msgvault = pkgs.callPackage ./pkgs/msgvault {};
@@ -75,7 +74,6 @@
       murmure = self.packages.${final.system}.murmure;
       ollama = self.packages.${final.system}.ollama;
       stoat-desktop = self.packages.${final.system}.stoat-desktop;
-      deepseek-harness = self.packages.${final.system}.deepseek-harness;
       mtplvcap = self.packages.${final.system}.mtplvcap;
       higgsfield = self.packages.${final.system}.higgsfield;
       msgvault = self.packages.${final.system}.msgvault;

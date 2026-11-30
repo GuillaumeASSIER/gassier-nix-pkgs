@@ -29,8 +29,7 @@ nix develop
 | gitea-cli | `buildGo127Module` | `src.hash`, `vendorHash` — hosted on gitea.com; `nix-update --flake gitea-cli` handles the Gitea forge (tag `vX.Y.Z`) |
 | mimo-code | `stdenvNoCC` | `src.hash`, `node_modules.outputHash` |
 | torlink | `buildNpmPackage` | `src.hash`, `npmDepsHash` |
-| deepseek-harness | `stdenv` (pnpm monorepo) | `src.hash`, `pnpmDeps.hash` — no git tags upstream: bump manually by pinning a new master commit (rev + version from `package.json` + hashes) |
-|mtplvcap|`buildGoModule`|`src.hash`, `vendorHash`|
+| mtplvcap|`buildGoModule`|`src.hash`, `vendorHash`|
 | ollama | `buildGo127Module` + CMake FetchContent | `src.hash`, `vendorHash`, and the `llamaCppSrc` tag/hash — bump the llama.cpp pin manually to the tag in upstream's `LLAMA_CPP_VERSION` file |
 | murmure | prebuilt `.deb` | `src.hash` |
 | stoat-desktop, higgsfield, msgvault | prebuilt release binaries | `src.hash` / `sources.json` (regenerate with `update.py`) |

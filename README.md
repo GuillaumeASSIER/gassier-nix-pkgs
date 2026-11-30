@@ -13,7 +13,6 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | torlink | 1.11.1 | [baairon/torlink](https://github.com/baairon/torlink) |
 | ollama | 0.40.19 | [ollama/ollama](https://github.com/ollama/ollama) |
 | stoat-desktop | 1.5.4 | [stoatchat/for-desktop](https://github.com/stoatchat/for-desktop) |
-| deepseek-harness | 0.2.3-alpha.3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) |
 | mtplvcap | 1.6.2 | [puhitaku/mtplvcap](https://github.com/puhitaku/mtplvcap) |
 | higgsfield | 1.2.3 | [higgsfield-ai/cli](https://github.com/higgsfield-ai/cli) |
 | msgvault | 0.26.0 | [kenn-io/msgvault](https://github.com/kenn-io/msgvault) |
