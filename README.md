@@ -22,6 +22,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | pdfcraft | 0.22.0 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
 | mailcraft | 0.43.0 | [ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft) |
 | solidcraft | 0.51.2 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
+| zen-desktop | 0.31.1 | [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) |
 
 ## Installation and Usage
 

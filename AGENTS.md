@@ -36,6 +36,7 @@ nix develop
 | lightcraft, photocraft, filmcraft, pdfcraft | `rustPlatform.buildRustPackage` (storytold craft family) | `src.hash` + the git-dep `outputHashes` for the changed checkouts (one entry per git rev, keyed by a representative crate) — pdfcraft vendors deps with `fetchCargoVendor`, so it has a single `cargoDeps` hash; the craft-fonts flake input pin must match upstream's `craft-fonts-ref` |
 | mailcraft | `rustPlatform.buildRustPackage` | `src.hash` + git-dep `outputHashes` |
 | solidcraft | `rustPlatform.buildRustPackage` | `src.hash` only (no git deps: egui is vendored in-tree) |
+| zen-desktop | wails app: `buildGoModule` (go_1_27) + nested `buildNpmPackage` frontend | `src.hash`, `vendorHash`, and the nested `frontend`'s `npmDepsHash` — the frontend hash must be fixed manually on bumps (nix-update cannot see it); version comes from the release tag, not `wails.json`, which lags |
 
 ## Bumping versions
 

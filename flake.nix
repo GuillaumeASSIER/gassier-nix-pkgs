@@ -47,6 +47,7 @@
       pdfcraft = pkgs.callPackage ./pkgs/pdfcraft (craftArgs system);
       mailcraft = pkgs.callPackage ./pkgs/mailcraft {};
       solidcraft = pkgs.callPackage ./pkgs/solidcraft {};
+      zen-desktop = pkgs.callPackage ./pkgs/zen-desktop {};
       default = self.packages.${system}.godap;
     });
 
@@ -83,6 +84,7 @@
       pdfcraft = self.packages.${final.system}.pdfcraft;
       mailcraft = self.packages.${final.system}.mailcraft;
       solidcraft = self.packages.${final.system}.solidcraft;
+      zen-desktop = self.packages.${final.system}.zen-desktop;
     };
   };
 }
