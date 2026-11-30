@@ -45,6 +45,9 @@
       lightcraft = pkgs.callPackage ./pkgs/lightcraft (craftArgs system);
       photocraft = pkgs.callPackage ./pkgs/photocraft (craftArgs system);
       filmcraft = pkgs.callPackage ./pkgs/filmcraft (craftArgs system);
+      pdfcraft = pkgs.callPackage ./pkgs/pdfcraft (craftArgs system);
+      mailcraft = pkgs.callPackage ./pkgs/mailcraft {};
+      solidcraft = pkgs.callPackage ./pkgs/solidcraft {};
       default = self.packages.${system}.godap;
     });
 
@@ -79,6 +82,9 @@
       lightcraft = self.packages.${final.system}.lightcraft;
       photocraft = self.packages.${final.system}.photocraft;
       filmcraft = self.packages.${final.system}.filmcraft;
+      pdfcraft = self.packages.${final.system}.pdfcraft;
+      mailcraft = self.packages.${final.system}.mailcraft;
+      solidcraft = self.packages.${final.system}.solidcraft;
     };
   };
 }
