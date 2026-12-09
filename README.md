@@ -7,7 +7,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | Package | Version | Source |
 | --- | --- | --- |
 | godap | 2.12.2 | [Macmod/godap](https://github.com/Macmod/godap) |
-| gitea-cli | 1.2.0 | [gitea/cli](https://gitea.com/gitea/cli) |
+| gitea-cli | 2.1.0 | [gitea/cli](https://gitea.com/gitea/cli) |
 | mimo-code | 0.1.18 | [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) |
 | murmure | 2.0.3 | [Kieierra/murmure](https://github.com/Kieirra/murmure) |
 | torlink | 1.11.1 | [baairon/torlink](https://github.com/baairon/torlink) |
