@@ -32,6 +32,7 @@ nix develop
 | mtplvcap|`buildGoModule`|`src.hash`, `vendorHash`|
 | ollama | `buildGo127Module` + CMake FetchContent | `src.hash`, `vendorHash`, and the `llamaCppSrc` tag/hash — bump the llama.cpp pin manually to the tag in upstream's `LLAMA_CPP_VERSION` file |
 | murmure | prebuilt `.deb` | `src.hash` |
+| fluxer | `appimageTools.wrapType2` (official stable AppImage) | `hash` — version + hash are also in the upstream feed: `curl -fsS https://pkgs.fluxer.com/desktop/stable/linux/x64/latest` |
 | stoat-desktop, higgsfield, msgvault | prebuilt release binaries | `src.hash` / `sources.json` (regenerate with `update.py`) |
 | lightcraft, photocraft, filmcraft, pdfcraft | `rustPlatform.buildRustPackage` (storytold craft family) | `src.hash` + the git-dep `outputHashes` for the changed checkouts (one entry per git rev, keyed by a representative crate) — pdfcraft vendors deps with `fetchCargoVendor`, so it has a single `cargoDeps` hash; the craft-fonts flake input pin must match upstream's `craft-fonts-ref` |
 | mailcraft | `rustPlatform.buildRustPackage` | `src.hash` + git-dep `outputHashes` |

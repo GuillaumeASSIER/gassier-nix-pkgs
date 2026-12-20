@@ -48,6 +48,7 @@
       mailcraft = pkgs.callPackage ./pkgs/mailcraft {};
       solidcraft = pkgs.callPackage ./pkgs/solidcraft {};
       zen-desktop = pkgs.callPackage ./pkgs/zen-desktop {};
+      fluxer = pkgs.callPackage ./pkgs/fluxer {};
       default = self.packages.${system}.godap;
     });
 
@@ -85,6 +86,7 @@
       mailcraft = self.packages.${final.system}.mailcraft;
       solidcraft = self.packages.${final.system}.solidcraft;
       zen-desktop = self.packages.${final.system}.zen-desktop;
+      fluxer = self.packages.${final.system}.fluxer;
     };
   };
 }
