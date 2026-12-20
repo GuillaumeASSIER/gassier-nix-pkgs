@@ -23,7 +23,22 @@
       # x86_64-darwin dropped: nixpkgs 26.11 no longer supports it.
     ];
     forAllSystems = f: nixpkgs.lib.genAttrs systems (system: f system);
-    pkgsFor = system: nixpkgs.legacyPackages.${system};
+    # discord-phoenix is unfree (Discord), allow only that package family;
+    # the inner payload derivations keep the package pname, so a name
+    # check covers them too.
+    allowUnfree = pkg:
+      builtins.elem (nixpkgs.lib.getName pkg) [
+        "discord-phoenix"
+        "discord-phoenix-canary"
+        "discord-phoenix-development"
+        "discord-phoenix-ptb"
+        "discord-phoenix-stable"
+      ];
+    pkgsFor = system:
+      import nixpkgs {
+        inherit system;
+        config.allowUnfreePredicate = allowUnfree;
+      };
     # Extra arguments shared by the Rust craft apps (storytold): the CJK fonts
     # embedded at build time.
     craftArgs = system: {craft-fonts = craft-fonts;};
@@ -49,6 +64,19 @@
       solidcraft = pkgs.callPackage ./pkgs/solidcraft {};
       zen-desktop = pkgs.callPackage ./pkgs/zen-desktop {};
       fluxer = pkgs.callPackage ./pkgs/fluxer {};
+      discord-phoenix = pkgs.callPackage ./pkgs/discord-phoenix {};
+      discord-phoenix-canary = pkgs.callPackage ./pkgs/discord-phoenix/canary.nix {
+        discord-phoenix = self.packages.${system}.discord-phoenix;
+      };
+      discord-phoenix-development = pkgs.callPackage ./pkgs/discord-phoenix/development.nix {
+        discord-phoenix = self.packages.${system}.discord-phoenix;
+      };
+      discord-phoenix-ptb = pkgs.callPackage ./pkgs/discord-phoenix/ptb.nix {
+        discord-phoenix = self.packages.${system}.discord-phoenix;
+      };
+      discord-phoenix-stable = pkgs.callPackage ./pkgs/discord-phoenix/stable.nix {
+        discord-phoenix = self.packages.${system}.discord-phoenix;
+      };
       default = self.packages.${system}.godap;
     });
 
@@ -87,6 +115,11 @@
       solidcraft = self.packages.${final.system}.solidcraft;
       zen-desktop = self.packages.${final.system}.zen-desktop;
       fluxer = self.packages.${final.system}.fluxer;
+      discord-phoenix = self.packages.${final.system}.discord-phoenix;
+      discord-phoenix-canary = self.packages.${final.system}.discord-phoenix-canary;
+      discord-phoenix-development = self.packages.${final.system}.discord-phoenix-development;
+      discord-phoenix-ptb = self.packages.${final.system}.discord-phoenix-ptb;
+      discord-phoenix-stable = self.packages.${final.system}.discord-phoenix-stable;
     };
   };
 }
