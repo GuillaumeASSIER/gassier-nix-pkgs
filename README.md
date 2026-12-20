@@ -7,7 +7,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | Package | Version | Source |
 | --- | --- | --- |
 | godap | 2.12.2 | [Macmod/godap](https://github.com/Macmod/godap) |
-| gitea-cli | 2.1.0 | [gitea/cli](https://gitea.com/gitea/cli) |
+| gitea-cli | 2.3.0 | [gitea/cli](https://gitea.com/gitea/cli) |
 | mimo-code | 0.1.18 | [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) |
 | murmure | 2.0.3 | [Kieierra/murmure](https://github.com/Kieirra/murmure) |
 | torlink | 1.11.1 | [baairon/torlink](https://github.com/baairon/torlink) |
@@ -24,6 +24,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | solidcraft | 0.51.2 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
 | zen-desktop | 0.31.1 | [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) |
 | fluxer | 2026.1219.40327 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) |
+| discord-phoenix | 2.0.101989 | [NixOS/nixpkgs PR #600743](https://github.com/NixOS/nixpkgs/pull/600743) |
 
 ## Installation and Usage
 

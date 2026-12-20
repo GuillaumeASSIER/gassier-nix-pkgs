@@ -6,14 +6,14 @@
 }:
 buildGo127Module rec {
   pname = "gitea-cli";
-  version = "2.1.0";
+  version = "2.3.0";
 
   src = fetchFromGitea {
     domain = "gitea.com";
     owner = "gitea";
     repo = "cli";
     tag = "v${version}";
-    hash = "sha256-RWQ+LRgZH0atFF9FkrxBRFncHSa8lL08KpbWuvWzXKQ=";
+    hash = "sha256-TSQ8uIIPYNNJP9ZIf6jFbaJDEvGRKb5zcDh/Ze5EXMk=";
     # gitea.com (Cloudflare) rejects nix's default user agent with 403
     curlOptsList = ["-A" "curl/8.0"];
   };
@@ -22,7 +22,7 @@ buildGo127Module rec {
   # 1. Set vendorHash to lib.fakeHash
   # 2. Build the derivation: nix build .#gitea-cli
   # 3. Copy the actual hash from the error message and replace lib.fakeHash
-  vendorHash = "sha256-HC/vkzbsWDA80R1L43AX+NMt6dHuzTOaCG929RWdwlo=";
+  vendorHash = "sha256-BruKK3robhK9VMYaO6QOE30Z2/sTwaLmwPpRN4UFTzM=";
 
   subPackages = ["cmd/gt"];
 
