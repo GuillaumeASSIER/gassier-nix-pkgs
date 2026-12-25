@@ -22,6 +22,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | pdfcraft | 0.22.0 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
 | mailcraft | 0.43.0 | [ZIDAN44/mailcraft](https://github.com/ZIDAN44/mailcraft) |
 | solidcraft | 0.51.2 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
+| wordcraft | 0.22.0 | [storytold/wordcraft](https://github.com/storytold/wordcraft) |
 | zen-desktop | 0.31.1 | [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) |
 | fluxer | 2026.1219.40327 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) |
 | discord-phoenix | 2.0.101989 | [NixOS/nixpkgs PR #600743](https://github.com/NixOS/nixpkgs/pull/600743) |

@@ -62,6 +62,7 @@
       pdfcraft = pkgs.callPackage ./pkgs/pdfcraft (craftArgs system);
       mailcraft = pkgs.callPackage ./pkgs/mailcraft {};
       solidcraft = pkgs.callPackage ./pkgs/solidcraft {};
+      wordcraft = pkgs.callPackage ./pkgs/wordcraft (craftArgs system);
       zen-desktop = pkgs.callPackage ./pkgs/zen-desktop {};
       fluxer = pkgs.callPackage ./pkgs/fluxer {};
       discord-phoenix = pkgs.callPackage ./pkgs/discord-phoenix {};
@@ -113,6 +114,7 @@
       pdfcraft = self.packages.${final.system}.pdfcraft;
       mailcraft = self.packages.${final.system}.mailcraft;
       solidcraft = self.packages.${final.system}.solidcraft;
+      wordcraft = self.packages.${final.system}.wordcraft;
       zen-desktop = self.packages.${final.system}.zen-desktop;
       fluxer = self.packages.${final.system}.fluxer;
       discord-phoenix = self.packages.${final.system}.discord-phoenix;
