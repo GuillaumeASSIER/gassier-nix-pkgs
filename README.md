@@ -25,6 +25,7 @@ Personal Nix flake repository hosting custom packages based on the latest stable
 | wordcraft | 0.22.0 | [storytold/wordcraft](https://github.com/storytold/wordcraft) |
 | zen-desktop | 0.31.1 | [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) |
 | fluxer | 2026.1219.40327 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) |
+| lobehub-desktop | 2.3.12 | [lobehub/lobehub](https://github.com/lobehub/lobehub) |
 | discord-phoenix | 2.0.101989 | [NixOS/nixpkgs PR #600743](https://github.com/NixOS/nixpkgs/pull/600743) |
 
 ## Installation and Usage

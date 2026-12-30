@@ -33,6 +33,9 @@
         "discord-phoenix-development"
         "discord-phoenix-ptb"
         "discord-phoenix-stable"
+        # lobehub-desktop: LobeHub Community License (Apache 2.0 with extra
+        # restrictions), not an OSI licence, so it needs an explicit pass.
+        "lobehub-desktop"
       ];
     pkgsFor = system:
       import nixpkgs {
@@ -65,6 +68,7 @@
       wordcraft = pkgs.callPackage ./pkgs/wordcraft (craftArgs system);
       zen-desktop = pkgs.callPackage ./pkgs/zen-desktop {};
       fluxer = pkgs.callPackage ./pkgs/fluxer {};
+      lobehub-desktop = pkgs.callPackage ./pkgs/lobehub {};
       discord-phoenix = pkgs.callPackage ./pkgs/discord-phoenix {};
       discord-phoenix-canary = pkgs.callPackage ./pkgs/discord-phoenix/canary.nix {
         discord-phoenix = self.packages.${system}.discord-phoenix;
@@ -117,6 +121,7 @@
       wordcraft = self.packages.${final.system}.wordcraft;
       zen-desktop = self.packages.${final.system}.zen-desktop;
       fluxer = self.packages.${final.system}.fluxer;
+      lobehub-desktop = self.packages.${final.system}.lobehub-desktop;
       discord-phoenix = self.packages.${final.system}.discord-phoenix;
       discord-phoenix-canary = self.packages.${final.system}.discord-phoenix-canary;
       discord-phoenix-development = self.packages.${final.system}.discord-phoenix-development;
